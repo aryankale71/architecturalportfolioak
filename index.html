@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Architectural internship portfolio of Aryan Anand Kale. Selected academic work, leadership, experience and contact details.">
+<meta name="theme-color" content="#24251f">
+<title>Aryan Anand Kale — Architectural Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#25261f;--muted:#77776e;--paper:#f3f0e8;--cream:#e7dfcf;--line:#d5cebf;--olive:#77765d;--white:#fbfaf6}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit}button{font:inherit}
+.site-nav{position:fixed;z-index:20;top:0;left:0;right:0;display:flex;justify-content:flex-end;align-items:center;gap:clamp(12px,2.2vw,32px);padding:22px 5vw;background:rgba(243,240,232,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(100,95,80,.14)}
+.site-nav a{text-decoration:none;text-transform:uppercase;letter-spacing:.12em;font-size:11px;font-weight:700;white-space:nowrap;transition:opacity .2s}.site-nav a:hover{opacity:.55}
+.menu-toggle{display:none;border:0;background:none;font-size:22px;color:var(--ink)}
+.hero{min-height:100svh;position:relative;display:flex;align-items:flex-start;justify-content:center;text-align:center;background:#222 url("assets/portfolio-cover.png") center center/cover no-repeat;color:#f3ead9;padding:clamp(110px,15vh,170px) 24px 50px}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,15,13,.22),rgba(12,15,13,.06) 45%,rgba(12,15,13,.12))}
+.hero-copy{position:relative;z-index:1;text-shadow:0 2px 18px rgba(0,0,0,.3)}
+.hero-kicker{font-size:clamp(10px,1.15vw,15px);letter-spacing:.42em;text-transform:uppercase;margin-bottom:22px}
+.hero h1{font-family:"Playfair Display",serif;font-weight:400;font-size:clamp(42px,7.6vw,100px);line-height:1.02;letter-spacing:.13em;text-transform:uppercase;margin:0}
+.hero-sub{font-size:11px;letter-spacing:.28em;text-transform:uppercase;margin-top:24px}
+.scroll-note{position:absolute;z-index:1;bottom:26px;left:0;right:0;font-size:10px;letter-spacing:.25em;text-transform:uppercase}
+section{padding:110px 8vw;min-height:78vh}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:48px;border-bottom:1px solid var(--line);padding-bottom:18px}
+.eyebrow{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--olive);font-weight:700}.section-head h2{font-family:"Playfair Display",serif;font-weight:400;font-size:clamp(36px,5vw,64px);margin:8px 0 0;line-height:1}
+.page-no{font-family:"Playfair Display",serif;color:#a49b88;font-size:34px}
+.about-grid{display:grid;grid-template-columns:minmax(220px, .78fr) 1.5fr;gap:7vw;align-items:start}
+.profile-wrap{position:relative}.profile-wrap img{width:100%;max-height:590px;object-fit:cover;object-position:center 20%;display:block;filter:saturate(.82)}.profile-tag{margin-top:12px;color:var(--muted);font-size:10px;letter-spacing:.18em;text-transform:uppercase}
+.intro{font-family:"Playfair Display",serif;font-size:clamp(22px,2.5vw,34px);line-height:1.45;margin:0 0 22px}.body-copy{color:#55564e;line-height:1.85;font-size:14px;max-width:850px}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px 42px;margin-top:44px}.info-block h3{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--olive);margin:0 0 12px}.info-block p{font-size:13px;line-height:1.8;margin:0;color:#55564e}
+.skill-logos{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.skill-logos img{width:44px;height:44px;object-fit:contain;padding:8px;background:#e9e4d9;border-radius:10px;filter:grayscale(1);transition:.2s}.skill-logos img:hover{filter:none;transform:translateY(-3px)}
+#positions{background:#e8e3d8}.positions-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:7vw;align-items:center}.positions-photo img{width:100%;max-height:680px;object-fit:cover;object-position:center 18%;display:block}.positions-list{list-style:none;padding:0;margin:0}.positions-list li{padding:22px 0;border-bottom:1px solid #cfc7b8}.positions-list strong{display:block;font-size:14px;letter-spacing:.04em}.positions-list span{display:block;margin-top:7px;color:var(--muted);font-size:12px;line-height:1.6}
+#content{background:var(--white)}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.project-card{border:1px solid var(--line);padding:26px 28px;background:#f7f5ef;display:flex;flex-direction:column;min-height:205px;transition:transform .2s,border-color .2s}.project-card:hover{transform:translateY(-4px);border-color:var(--olive)}.project-meta{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--olive)}.project-card h3{font-family:"Playfair Display",serif;font-weight:400;font-size:26px;margin:16px 0 22px}.project-card p{font-size:12px;color:var(--muted);margin:0 0 22px}.project-actions{display:flex;gap:18px;margin-top:auto;flex-wrap:wrap}.project-actions a{font-size:10px;text-transform:uppercase;letter-spacing:.16em;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:4px}
+#experience{background:#efede5}.experience-layout{display:grid;grid-template-columns:1fr 1fr;gap:7vw}.experience-layout h3{font-size:11px;text-transform:uppercase;letter-spacing:.2em;color:var(--olive);margin:0 0 20px}.people-list,.personal-list{list-style:none;padding:0;margin:0}.people-list li{padding:13px 0;border-bottom:1px solid var(--line);font-family:"Playfair Display",serif;font-size:23px}.personal-list li{display:grid;grid-template-columns:58px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.6}.personal-list b{color:var(--olive);font-size:11px;letter-spacing:.1em}
+#contact{background:#282a23;color:#f3f0e8;min-height:75vh}.contact-head{border-color:#55564d}.contact-head .eyebrow{color:#c3b99f}.contact-head .page-no{color:#a9a28f}.contact-lead{font-family:"Playfair Display",serif;font-size:clamp(35px,6vw,78px);font-weight:400;line-height:1.1;max-width:850px;margin:0 0 52px}.contact-links{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.contact-item{padding:20px 0;border-top:1px solid #55564d}.contact-item span{display:block;color:#b9b4a6;font-size:10px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:12px}.contact-item a{font-size:14px;text-decoration:none;overflow-wrap:anywhere}.contact-item a:hover{color:#d7c9a8}.thanks{margin-top:90px;text-align:right;font-family:"Playfair Display",serif;font-size:24px;color:#d6cbb5}
+footer{background:#282a23;color:#aaa69b;padding:18px 8vw;font-size:10px;letter-spacing:.12em;text-transform:uppercase;border-top:1px solid #4b4c43;display:flex;justify-content:space-between;gap:15px}
+@media(max-width:760px){.site-nav{justify-content:space-between;padding:15px 5vw}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:57px;left:0;right:0;background:var(--paper);padding:20px 5vw 26px;flex-direction:column;align-items:flex-end;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.site-nav a{font-size:12px}.hero{background-position:54% center}.hero h1{letter-spacing:.08em}.about-grid,.positions-grid,.experience-layout{grid-template-columns:1fr}.profile-wrap{max-width:420px}.positions-photo{max-width:480px}.info-grid{grid-template-columns:1fr}.project-grid{grid-template-columns:1fr}.contact-links{grid-template-columns:1fr}.thanks{text-align:left;margin-top:60px}section{padding:85px 7vw;min-height:auto}.section-head{margin-bottom:34px}footer{padding:18px 7vw;flex-direction:column}}
+</style>
+</head>
+<body>
+<nav class="site-nav" aria-label="Main navigation">
+  <a href="#top" class="brand">AAK / PORTFOLIO</a>
+  <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" onclick="toggleMenu()">☰</button>
+  <div class="nav-links" id="navLinks">
+    <a href="#about" onclick="closeMenu()">About</a>
+    <a href="#positions" onclick="closeMenu()">Position &amp; Achievements</a>
+    <a href="#content" onclick="closeMenu()">Content</a>
+    <a href="#experience" onclick="closeMenu()">Experience</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="scroll-note">Scroll to explore&nbsp; ↓</div>
+</header>
+
+<section id="about">
+  <div class="section-head"><div><div class="eyebrow">02 / About</div><h2>A little about me.</h2></div><div class="page-no">02</div></div>
+  <div class="about-grid">
+    <div class="profile-wrap"><img src="assets/aryan-a2.jpeg" alt="Portrait of Aryan Anand Kale"><div class="profile-tag">Aryan Anand Kale · Architecture</div></div>
+    <div>
+      <p class="intro">HELLO, I’m Aryan Anand Kale.</p>
+      <p class="body-copy">I’m a fourth-year architecture student at SOA, DYPCET Kolhapur. With a creative mind and strong skills in working drawings (WD), I enjoy turning ideas into practical, buildable designs. I am a strong communicator who can clearly explain concepts to get clients and teams on board, and I thrive on collaboration and solving problems calmly under pressure.</p>
+      <p class="body-copy">Alongside my studies, I bring hands-on field experience—having completed 2 interior projects and currently handling 3 ongoing projects (2 interior and 1 residential). I am excited to bring both my academic foundation and practical site knowledge to your firm as an intern.</p>
+      <div class="info-grid">
+        <div class="info-block"><h3>Education</h3><p><b>Bachelor of Architecture</b><br>Student Batch · 2023–2028<br>School of Architecture, D. Y. Patil College of Engineering and Technology, Kasba Bawda, Kolhapur.</p></div>
+        <div class="info-block"><h3>Languages</h3><p>Marathi · English · Hindi</p></div>
+        <div class="info-block"><h3>Fortes &amp; Interests</h3><p>Sketching · Photography · Movies · Travel</p></div>
+        <div class="info-block"><h3>Software</h3><div class="skill-logos" aria-label="Software logos">
+          <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/autocad.svg" alt="AutoCAD logo" title="AutoCAD">
+          <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/sketchup.svg" alt="SketchUp logo" title="SketchUp">
+          <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/d5render.svg" alt="D5 Render logo" title="D5 Render">
+          <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/lumion.svg" alt="Lumion logo" title="Lumion">
+          <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/canva.svg" alt="Canva logo" title="Canva">
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="positions">
+  <div class="section-head"><div><div class="eyebrow">03 / Leadership</div><h2>Positions &amp; achievements.</h2></div><div class="page-no">03</div></div>
+  <div class="positions-grid">
+    <div class="positions-photo"><img src="assets/aryan-a1.jpeg" alt="Aryan Anand Kale in formal attire"></div>
+    <ul class="positions-list">
+      <li><strong>President — AAKAR 2026</strong><span>School of Architecture, DYPCET</span></li>
+      <li><strong>Sports Coordinator — AAKAR 2025</strong><span>School of Architecture, DYPCET</span></li>
+      <li><strong>Lead — Ethos Club 2024</strong><span>School of Architecture, DYPCET</span></li>
+      <li><strong>Lead — ArCause ShramA Fellowship 2.0</strong></li>
+      <li><strong>Chief — Placement Drive, SOA, DYPCET, Kolhapur</strong><span>2023–2026</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="content">
+  <div class="section-head"><div><div class="eyebrow">04 / Selected academic work</div><h2>Content.</h2></div><div class="page-no">04</div></div>
+  <div class="project-grid">
+    <article class="project-card"><div class="project-meta">2nd Year · Semester 04</div><h3>Military School</h3><p>Academic design project</p><div class="project-actions"><a href="assets/projects/military-school-sem4.pdf" target="_blank" rel="noopener">View PDF ↗</a><a href="assets/projects/military-school-sem4.pdf" download>Download</a></div></article>
+    <article class="project-card"><div class="project-meta">3rd Year · Semester 05</div><h3>Gynac Hospital</h3><p>Academic design project</p><div class="project-actions"><a href="assets/projects/gynac-hospital-sem5.pdf" target="_blank" rel="noopener">View PDF ↗</a><a href="assets/projects/gynac-hospital-sem5.pdf" download>Download</a></div></article>
+    <article class="project-card"><div class="project-meta">3rd Year · Semester 05</div><h3>Landscape Design</h3><p>Landscape planning and design</p><div class="project-actions"><a href="assets/projects/landscape-design-sem5.pdf" target="_blank" rel="noopener">View PDF ↗</a><a href="assets/projects/landscape-design-sem5.pdf" download>Download</a></div></article>
+    <article class="project-card"><div class="project-meta">3rd Year · Semester 06</div><h3>Clothing Factory</h3><p>Industrial architecture project</p><div class="project-actions"><a href="assets/projects/clothing-factory-sem6.pdf" target="_blank" rel="noopener">View PDF ↗</a><a href="assets/projects/clothing-factory-sem6.pdf" download>Download</a></div></article>
+    <article class="project-card"><div class="project-meta">3rd Year · Semester 06</div><h3>Bungalow — Working Drawings</h3><p>Technical drawings and detailing</p><div class="project-actions"><a href="assets/projects/bungalow-working-drawings-sem6.pdf" target="_blank" rel="noopener">View PDF ↗</a><a href="assets/projects/bungalow-working-drawings-sem6.pdf" download>Download</a></div></article>
+    <article class="project-card"><div class="project-meta">4th Year · Semester 07</div><h3>Interior Design</h3><p>Interior design studio project</p><div class="project-actions"><a href="assets/projects/interior-design-sem7.pdf" target="_blank" rel="noopener">View PDF ↗</a><a href="assets/projects/interior-design-sem7.pdf" download>Download</a></div></article>
+    <article class="project-card"><div class="project-meta">4th Year · Semester 07</div><h3>Neighbourhood Design</h3><p>Urban design and neighbourhood planning</p><div class="project-actions"><a href="assets/projects/neighbourhood-design-sem7.pdf" target="_blank" rel="noopener">View PDF ↗</a><a href="assets/projects/neighbourhood-design-sem7.pdf" download>Download</a></div></article>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="section-head"><div><div class="eyebrow">05 / Practice</div><h2>Experience.</h2></div><div class="page-no">05</div></div>
+  <div class="experience-layout">
+    <div><h3>Worked with</h3><ul class="people-list"><li>Er. Amar Dhumal</li><li>Er. Rohit</li><li>Er. Kedar Haval</li><li>Ar. Pravin Patil</li><li>Ar. Parag Gojim</li></ul></div>
+    <div><h3>Personal projects</h3><ul class="personal-list">
+      <li><b>2024</b><span>Sangar House — Interior</span></li>
+      <li><b>2025</b><span>Golden Touch Cafe — Interior</span></li>
+      <li><b>2026</b><span>Prince Ice Cream — Interior</span></li>
+      <li><b>2026</b><span>Puppy &amp; Pals Animal Clinic &amp; Pet Shop — Interior</span></li>
+      <li><b>2026</b><span>Ramdas Genjage — Residential Renovation Project</span></li>
+      <li><b>2026</b><span>Jambhale Park — Row Bungalow &amp; Bungalow Elevations and Renders</span></li>
+      <li><b>2026</b><span>Shital Patil — Residential Consulting</span></li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-head contact-head"><div><div class="eyebrow">06 / Get in touch</div><h2>Contact.</h2></div><div class="page-no">06</div></div>
+  <p class="contact-lead">LET’S BUILD<br>SOMETHING TOGETHER.</p>
+  <div class="contact-links">
+    <div class="contact-item"><span>Call / WhatsApp</span><a href="tel:+918109027171">+91 81090 27171</a><br><a href="https://wa.me/918109027171" target="_blank" rel="noopener">Message on WhatsApp ↗</a></div>
+    <div class="contact-item"><span>Email</span><a href="mailto:aryananandkale10@gmail.com">aryananandkale10@gmail.com</a></div>
+    <div class="contact-item"><span>Instagram</span><a href="https://www.instagram.com/aryan_anand_kale?gwpx=MXN5dHlhN2U3MjdlYw==" target="_blank" rel="noopener">@aryan_anand_kale ↗</a></div>
+  </div>
+  <div class="thanks">Thank you.</div>
+</section>
+<footer><span>© 2026 Aryan Anand Kale</span><span>Architectural Internship Portfolio</span></footer>
+<script>
+function toggleMenu(){const n=document.getElementById('navLinks');const b=document.querySelector('.menu-toggle');n.classList.toggle('open');b.setAttribute('aria-expanded',n.classList.contains('open'))}
+function closeMenu(){document.getElementById('navLinks').classList.remove('open');document.querySelector('.menu-toggle').setAttribute('aria-expanded','false')}
+</script>
+</body>
+</html>
